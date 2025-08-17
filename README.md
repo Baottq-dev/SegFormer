@@ -149,20 +149,3 @@ The evaluation script generates visualizations showing:
 - Predicted segmentation masks
 
 These visualizations are saved in the output directory for each test dataset.
-
-## Citation
-
-If you use this code for your research, please cite the original SegFormer paper:
-
-```
-@article{xie2021segformer,
-  title={SegFormer: Simple and Efficient Design for Semantic Segmentation with Transformers},
-  author={Xie, Enze and Wang, Wenhai and Yu, Zhiding and Anandkumar, Anima and Alvarez, Jose M and Luo, Ping},
-  journal={arXiv preprint arXiv:2105.15203},
-  year={2021}
-}
-```
-
-## License
-
-[MIT License](LICENSE) 
